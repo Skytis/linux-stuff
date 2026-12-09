@@ -144,7 +144,7 @@ A collection of Linux programs, utilities, workarounds and other relevant notes.
   * Use [FeedForge](https://github.com/balki97/FeedForge) to convert Rocksmith DLCs to feedpaks
 
 ## Speedrunning
-* Diablo https://www.speedrun.com/diablo/guides/muv82 (currently doesn't work with newer LiveSplit versions, must install an older one that doesn't require .NET 4.8.1 (4.8 is fine))
+* Diablo https://www.speedrun.com/diablo/guides/muv82
 * Left 4 Dead 2 https://l4dsr.github.io/l4dsr-wiki/docs/tutorials/welcome/linux
 * Neon White https://docs.google.com/document/d/12-BM0nusC79bhog5vBabLPoMeZBy2WoBKVKndpVXOJs (only for getting mods running, I couldn't get autosplitting to work)
 
