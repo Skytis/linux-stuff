@@ -246,3 +246,12 @@ Categories=Internet;
   * Match whole window class: no
   * Window types: all selected
   * Desktop file name: apply initially `Waterfox`
+
+## [Yamaha AG DSP Controller](https://github.com/DejfCold/ag-dsp-controller)
+* Controller software for the Yamaha AG03 (and 06)
+* Installation steps:
+  * `sudo pacman -S --needed curl unzip wine gcc`
+  * `git clone https://github.com/DejfCold/ag-dsp-controller.git ag-dsp-controller-test`
+  * `cd ag-dsp-controller-test`
+  * `./install-fedora.sh && env WINEPREFIX="$PWD/test-wine-prefix" ./ag-dsp-controller`
+* This is different from [this AUR package](https://aur.archlinux.org/packages/ag-dsp-controller) which did not work for me
