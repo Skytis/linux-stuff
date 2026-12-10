@@ -176,6 +176,9 @@ A collection of Linux programs, utilities, workarounds and other relevant notes.
 ## [FreeTube](https://flathub.org/en/apps/io.freetubeapp.FreeTube)
 * Privacy focused YouTube app. I like to use it to watch videos that I don't want to give a "view" (usually ones with terrible titles)
 
+## [G502 Hub](https://github.com/Ahmedxsaad/g502-hub)
+* Unofficial G Hub alternative for G502 mice. Works with my G502 X Lightspeed
+
 ## [Gear Lever](https://flathub.org/en/apps/it.mijorus.gearlever)
 * Manage and update AppImages on Kubuntu (on CachyOS I use Shelly)
 
