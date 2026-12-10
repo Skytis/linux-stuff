@@ -4,7 +4,6 @@ A collection of Linux programs, utilities, workarounds and other relevant notes.
 # General notes
 * I use CachyOS (since October 2026), so newer notes will be for that
 * I used Kubuntu (26.04) previously and hate X11, so stuff might be different if you're on another distro, especially if it's not Arch-based (for the newer entries) or Debian-based and/or if you use X11 (ew)
-  * Avoid Snaps if possible, they are often outdated (sometimes months, a year or even more) and sometimes not tested properly (for example they rolled out a beta version of Slack to everyone which didn't work)
 * I prefer flat as a packaging format because they work on every distro, so most links are flat. Some programs require extra tinkering for the flat version due to permission shenanigans and for some programs I haven't figured that out, so I don't use the flat version
 
 # Kubuntu
@@ -19,6 +18,9 @@ A collection of Linux programs, utilities, workarounds and other relevant notes.
 
 ## AppImages don't work
 * You need to allow it in AppArmor, see https://askubuntu.com/questions/1512287/obsidian-appimage-the-suid-sandbox-helper-binary-was-found-but-is-not-configu/1528215#1528215
+
+## Avoid Snaps if possible
+* They are often outdated (sometimes months, a year or even more) and sometimes not tested properly (for example they rolled out a beta version of Slack to everyone which didn't work)
 
 # Streaming/Recording
 
